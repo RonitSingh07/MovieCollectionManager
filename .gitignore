@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+*.log
+report_render/
+append_prompts_to_report.py
+Movie_Collection_Manager_Project_Report_working.docx
+Movie_Collection_Manager_Project_Report.docx
